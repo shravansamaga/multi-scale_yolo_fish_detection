@@ -1,0 +1,25 @@
+https://www.kaggle.com/datasets/trainingdatapro/fish-tracking-dataset?resource=download
+https://www.kaggle.com/datasets/neloybarman018/bengali-fish-images-dataset
+https://www.kaggle.com/datasets/sripaadsrinivasan/fish-species-image-data
+
+
+https://www.kaggle.com/datasets/hiyaro/doesimagehavefish
+https://www.kaggle.com/datasets/arifagustyawan/fresh-and-not-fresh-fish-dataset
+
+
+https://www.kaggle.com/search?q=fish+image+in%3Adatasets
+https://www.kaggle.com/datasets/giannisgeorgiou/fish-or-no-fish-simple-images
+https://www.kaggle.com/datasets/akshatsng/underwater-dataset-for-8-classes-with-label
+https://www.kaggle.com/datasets/giannisgeorgiou/fish-or-no-fish-species-images
+https://www.kaggle.com/datasets/thkashfia/fish-dataset
+https://www.kaggle.com/datasets/israkkayum/fishspeciesbd-a-real-world-fish-market-image
+https://www.kaggle.com/datasets/ioannisbetounis/fishes
+https://www.kaggle.com/datasets/akashguna/fish-detection-dataset
+https://www.kaggle.com/datasets/sripaadsrinivasan/fish-species-image-data
+https://www.kaggle.com/datasets/crowww/a-large-scale-fish-dataset
+https://www.kaggle.com/datasets/markdaniellampa/fish-dataset
+https://www.kaggle.com/datasets/jiscecseaiml/fish-classification-dataset
+https://www.kaggle.com/datasets/chandavandann/global-fish-species-image-dataset-inaturalist
+
+ashirvads paper has this dataset
+https://data.mendeley.com/datasets/7w45jx35hd/1
